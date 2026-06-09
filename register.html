@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/generel.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+
+    <link id="theme-style" rel="stylesheet" href="css/light.css" />
+
+    <script src="js/darkmode.js" defer></script>
+    <title>Kontaktformular</title>
+  </head>
+  <body>
+    <header>
+      <div class="theme-toggle">
+        <span>Light</span>
+
+        <label class="switch">
+          <input type="checkbox" id="darkmode-toggle" />
+          <span class="slider"></span>
+        </label>
+
+        <span>Dark</span>
+      </div>
+      <ul class="hovedmenu">
+        <li>
+          <a href="index.html">Forside</a>
+        </li>
+
+        <li>
+          <a href="grundlæggende-web.html">Tema 2</a>
+        </li>
+
+        <li>
+          <a href="grundlæggende-ux-ui.html">Tema 3</a>
+        </li>
+
+        <li>
+          <a href="grundlæggende-brugergrænsefladeudvikling.html">Tema 4</a>
+        </li>
+
+        <li>
+          <a href="Grundlæggende-indhold.html">Tema 5</a>
+        </li>
+
+        <li>
+          <a href="om-mig.html">Om mig</a>
+        </li>
+      </ul>
+    </header>
+
+    <main>
+      <a href="javascript:history.back()">← Tilbage</a></a>
+      <section class="register">
+        <h1>Stil mig et spørgsmål</h1>
+
+        <p>Hvis du har spørgsmål til mig eller min uddannelse, er du meget velkommen til at kontakte mig på joan0010@stud.ek.dk eller udfylde formularen nedenfor:</p>
+
+        <hr />
+        <hr />
+        <form action="https://formspree.io/f/meewgawg" method="POST">
+          <label for="fornavn">Fornavn</label>
+          <input type="text" id="fornavn" name="fornavn" required />
+
+          <label for="efternavn">Efternavn</label>
+          <input type="text" id="efternavn" name="efternavn" required />
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="sporgsmaal">Spørgsmål</label>
+          <textarea id="sporgsmaal" name="sporgsmaal" rows="5" placeholder="Skriv dit spørgsmål her..." required></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+        <hr />
+        <hr />
+        <hr />
+        <hr />
+
+        <p><a href="index.html">->Klik her for at gå tilbage til forsiden<-</a></p>
+      </section>
+    </main>
+    <footer>&#169; Josefine Andersen 2026</footer>
+  </body>
+</html>
